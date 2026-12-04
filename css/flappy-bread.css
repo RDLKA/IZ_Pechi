@@ -1,0 +1,27 @@
+
+.flappy-page { max-width: 850px; margin: 0 auto; padding: 46px 24px 68px; }
+.flappy-intro { text-align: center; margin-bottom: 26px; }
+.flappy-intro h1 { margin: 8px 0 12px; font-family: 'Playfair Display', Georgia, serif; font-size: clamp(40px, 6vw, 60px); font-weight: 500; }
+.flappy-intro h1 em { color: var(--terracotta); font-weight: 500; }
+.flappy-intro p { margin: 0; color: var(--muted); line-height: 1.7; }
+.flappy-panel { padding: 18px; background: var(--paper); border: 1px solid var(--line); border-radius: 22px; box-shadow: var(--shadow); }
+.flappy-stats { display: flex; justify-content: center; gap: 80px; padding: 2px 0 15px; }
+.flappy-stats div { display: flex; flex-direction: column; align-items: center; gap: 3px; }
+.flappy-stats span { color: var(--muted); font-size: 11px; }
+.flappy-stats strong { color: var(--brown); font-size: 21px; font-variant-numeric: tabular-nums; }
+.flappy-stage { position: relative; overflow: hidden; border: 1px solid #c9d9bd; border-radius: 16px; background: #dcebd3; }
+#flappy-canvas { display: block; width: 100%; height: 480px; touch-action: manipulation; }
+.flappy-overlay { position: absolute; inset: 0; display: grid; place-items: center; padding: 18px; background: rgba(49, 65, 43, .22); }
+.flappy-overlay[hidden] { display: none; }
+.flappy-overlay-card { width: min(100%, 370px); padding: 25px; text-align: center; background: var(--paper); border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 15px 40px rgba(57,41,31,.15); }
+.flappy-overlay-icon { font-size: 43px; }
+.flappy-overlay-card h2 { margin: 8px 0; font-family: 'Playfair Display', Georgia, serif; font-size: 26px; }
+.flappy-overlay-card p { margin: 0 0 18px; color: var(--muted); font-size: 13px; line-height: 1.7; }
+.flappy-hint { margin: 14px 0 0; color: var(--muted); font-size: 11px; text-align: center; }
+.flappy-back { margin-top: 24px; text-align: center; }
+@media (max-width: 600px) {
+  .flappy-page { padding: 32px 15px 50px; }
+  .flappy-panel { padding: 11px; }
+  #flappy-canvas { height: 430px; }
+  .flappy-stats { gap: 55px; }
+}

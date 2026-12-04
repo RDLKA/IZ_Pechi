@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta
+      content="Из печи &mdash; уютная пекарня с хлебом, булочками, пирогами и десертами."
+      name="description"
+    />
+    <title>Выпечка &mdash; Из печи</title>
+    <link href="css/style.css" rel="stylesheet" />
+    <script defer="" src="js/script.js"></script>
+  </head>
+  <body class="">
+    <header class="site-header">
+      <div class="header-inner">
+        <a
+          aria-label="Из печи &mdash; на главную"
+          class="brand"
+          href="index.html"
+        >
+          <span aria-hidden="true" class="brand-mark">
+            <img src="img/logo-ip.png" alt="" />
+          </span>
+          <span>
+            <strong> Из печи </strong>
+            <small> пекарня с тёплым характером </small>
+          </span>
+        </a>
+        <nav aria-label="Основная навигация" class="main-nav">
+          <a class="nav-link" href="index.html"> Главная </a>
+          <a class="nav-link active" href="catalog.html"> Выпечка </a>
+          <a class="nav-link" href="blog.html"> Блог </a>
+          <a class="nav-link" href="about.html"> О пекарне </a>
+          <a class="nav-link" href="contacts.html"> Контакты </a>
+        </nav>
+        <div class="account-wrap">
+          <button
+            aria-expanded="false"
+            aria-haspopup="true"
+            class="account-button"
+            type="button"
+          >
+            Аккаунт
+            <span aria-hidden="true"> ⌄ </span>
+          </button>
+          <div class="account-menu">
+            <a data-demo="Аккаунт" href="#"> Мой аккаунт </a>
+            <a data-demo="История покупок" href="#"> История покупок </a>
+            <a href="games.html"> Игры </a>
+            <a href="contacts.html"> Связаться с техподдержкой </a>
+            <a data-demo="Настройки" href="#"> Настройки </a>
+            <a data-demo="Выход" href="#"> Выйти </a>
+          </div>
+        </div>
+        <button
+          aria-expanded="false"
+          aria-label="Открыть меню"
+          class="mobile-menu-button"
+          type="button"
+        >
+          ☰
+        </button>
+      </div>
+      <div class="mobile-nav">
+        <a class="nav-link" href="index.html"> Главная </a>
+        <a class="nav-link active" href="catalog.html"> Выпечка </a>
+        <a class="nav-link" href="blog.html"> Блог </a>
+        <a class="nav-link" href="about.html"> О пекарне </a>
+        <a class="nav-link" href="contacts.html"> Контакты </a>
+      </div>
+    </header>
+    <main>
+      <section class="page-intro">
+        <div class="page-intro-copy">
+          <span class="eyebrow"> Наш ассортимент </span>
+          <h1>
+            Выпечка
+            <em> на каждый день </em>
+          </h1>
+          <p>
+            Выбирай то, что подходит к твоему настроению: от простого хлеба до
+            сладкого десерта.
+          </p>
+        </div>
+      </section>
+      <section class="section catalog-section">
+        <div class="catalog-toolbar">
+          <div
+            aria-label="Фильтр по категориям"
+            class="filter-list"
+            role="group"
+          >
+            <button
+              aria-pressed="true"
+              class="filter-button active"
+              data-filter="Все"
+              type="button"
+            >
+              Всё
+            </button>
+            <button
+              aria-pressed="false"
+              class="filter-button"
+              data-filter="Хлеб"
+              type="button"
+            >
+              Хлеб
+            </button>
+            <button
+              aria-pressed="false"
+              class="filter-button"
+              data-filter="Булочки"
+              type="button"
+            >
+              Булочки
+            </button>
+            <button
+              aria-pressed="false"
+              class="filter-button"
+              data-filter="Пироги"
+              type="button"
+            >
+              Пироги
+            </button>
+            <button
+              aria-pressed="false"
+              class="filter-button"
+              data-filter="Десерты"
+              type="button"
+            >
+              Десерты
+            </button>
+          </div>
+          <span class="catalog-count" id="catalog-count"> 8 товаров </span>
+        </div>
+        <div class="product-grid catalog-grid" id="catalog-grid">
+          <a
+            class="product-card catalog-product"
+            data-category="Хлеб"
+            href="bread-village.html"
+          >
+            <div class="product-image">
+              <img
+                alt="Деревенский хлеб"
+                loading="lazy"
+                src="img/Деревенский хлеб.webp"
+              />
+              <span class="product-tag"> Хлеб </span>
+            </div>
+            <div class="product-card-body">
+              <span class="product-category"> 500 г </span>
+              <h3>Деревенский хлеб</h3>
+              <p class="product-short">
+                Румяная корочка, мягкий пористый мякиш и простой, знакомый вкус
+                домашнего хлеба. Хор&hellip;
+              </p>
+              <div class="product-card-bottom">
+                <strong> 120 ₽ </strong>
+                <span class="card-arrow"> &nearrow; </span>
+              </div>
+            </div>
+          </a>
+          <a
+            class="product-card catalog-product"
+            data-category="Хлеб"
+            href="bread-borodino.html"
+          >
+            <div class="product-image">
+              <img
+                alt="Бородинский хлеб"
+                loading="lazy"
+                src="img/Бородинский хлеб.webp"
+              />
+              <span class="product-tag"> Хлеб </span>
+            </div>
+            <div class="product-card-body">
+              <span class="product-category"> 500 г </span>
+              <h3>Бородинский хлеб</h3>
+              <p class="product-short">
+                Ароматный хлеб с насыщенным вкусом, лёгкой сладостью и
+                характерными пряными нотами. &hellip;
+              </p>
+              <div class="product-card-bottom">
+                <strong> 110 ₽ </strong>
+                <span class="card-arrow"> &nearrow; </span>
+              </div>
+            </div>
+          </a>
+          <a
+            class="product-card catalog-product"
+            data-category="Булочки"
+            href="bun-cinnamon.html"
+          >
+            <div class="product-image">
+              <img
+                alt="Булочка с корицей"
+                loading="lazy"
+                src="img/Булочка с корицей.jpg"
+              />
+              <span class="product-tag"> Булочки </span>
+            </div>
+            <div class="product-card-body">
+              <span class="product-category"> 120 г </span>
+              <h3>Булочка с корицей</h3>
+              <p class="product-short">
+                Мягкая булочка с ароматной корицей и нежной сладкой начинкой.
+                Хороший выбор к чаю ил&hellip;
+              </p>
+              <div class="product-card-bottom">
+                <strong> 95 ₽ </strong>
+                <span class="card-arrow"> &nearrow; </span>
+              </div>
+            </div>
+          </a>
+          <a
+            class="product-card catalog-product"
+            data-category="Булочки"
+            href="bun-poppy.html"
+          >
+            <div class="product-image">
+              <img
+                alt="Булочка с маком"
+                loading="lazy"
+                src="img/Булочка с маком.webp"
+              />
+              <span class="product-tag"> Булочки </span>
+            </div>
+            <div class="product-card-body">
+              <span class="product-category"> 100 г </span>
+              <h3>Булочка с маком</h3>
+              <p class="product-short">
+                Нежное сдобное тесто и щедрая начинка с маком. Классическая
+                выпечка для спокойного д&hellip;
+              </p>
+              <div class="product-card-bottom">
+                <strong> 85 ₽ </strong>
+                <span class="card-arrow"> &nearrow; </span>
+              </div>
+            </div>
+          </a>
+          <a
+            class="product-card catalog-product"
+            data-category="Пироги"
+            href="pie-salmon.html"
+          >
+            <div class="product-image">
+              <img
+                alt="Пирог с лососем"
+                loading="lazy"
+                src="img/Пирог с лососем.jpg"
+              />
+              <span class="product-tag"> Пироги </span>
+            </div>
+            <div class="product-card-body">
+              <span class="product-category"> 600 г </span>
+              <h3>Пирог с лососем</h3>
+              <p class="product-short">
+                Сытный пирог с нежной рыбной начинкой. Тонкое тесто подчёркивает
+                вкус лосося, а зеле&hellip;
+              </p>
+              <div class="product-card-bottom">
+                <strong> 850 ₽ </strong>
+                <span class="card-arrow"> &nearrow; </span>
+              </div>
+            </div>
+          </a>
+          <a
+            class="product-card catalog-product"
+            data-category="Пироги"
+            href="pie-apple.html"
+          >
+            <div class="product-image">
+              <img
+                alt="Пирог с яблоком"
+                loading="lazy"
+                src="img/Пирог с яблоком.jpg"
+              />
+              <span class="product-tag"> Пироги </span>
+            </div>
+            <div class="product-card-body">
+              <span class="product-category"> 600 г </span>
+              <h3>Пирог с яблоком</h3>
+              <p class="product-short">
+                Домашний пирог с яблочной начинкой и лёгким ароматом корицы. В
+                меру сладкий, с мягко&hellip;
+              </p>
+              <div class="product-card-bottom">
+                <strong> 620 ₽ </strong>
+                <span class="card-arrow"> &nearrow; </span>
+              </div>
+            </div>
+          </a>
+          <a
+            class="product-card catalog-product"
+            data-category="Десерты"
+            href="dessert-croissant.html"
+          >
+            <div class="product-image">
+              <img alt="Круассан" loading="lazy" src="img/Круассан.webp" />
+              <span class="product-tag"> Десерты </span>
+            </div>
+            <div class="product-card-body">
+              <span class="product-category"> 80 г </span>
+              <h3>Круассан</h3>
+              <p class="product-short">
+                Слоёная выпечка с золотистой хрустящей корочкой и воздушной
+                серединой. Подходит для &hellip;
+              </p>
+              <div class="product-card-bottom">
+                <strong> 140 ₽ </strong>
+                <span class="card-arrow"> &nearrow; </span>
+              </div>
+            </div>
+          </a>
+          <a
+            class="product-card catalog-product"
+            data-category="Десерты"
+            href="dessert-vatrushka.html"
+          >
+            <div class="product-image">
+              <img
+                alt="Творожная ватрушка"
+                loading="lazy"
+                src="img/творожная ватрушка.webp"
+              />
+              <span class="product-tag"> Десерты </span>
+            </div>
+            <div class="product-card-body">
+              <span class="product-category"> 110 г </span>
+              <h3>Творожная ватрушка</h3>
+              <p class="product-short">
+                Сдобная ватрушка с нежной творожной начинкой. Умеренная сладость
+                и знакомый вкус дом&hellip;
+              </p>
+              <div class="product-card-bottom">
+                <strong> 115 ₽ </strong>
+                <span class="card-arrow"> &nearrow; </span>
+              </div>
+            </div>
+          </a>
+        </div>
+        <p class="empty-filter" hidden="">В этой категории пока нет товаров.</p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-main">
+        <a class="brand footer-brand" href="index.html">
+          <span aria-hidden="true" class="brand-mark">
+            <img src="img/logo-ip.png" alt="" />
+          </span>
+          <span>
+            <strong> Из печи </strong>
+            <small> пекарня с тёплым характером </small>
+          </span>
+        </a>
+        <p>Свежая выпечка, простые ингредиенты и немного домашнего тепла.</p>
+        <div class="footer-contact">
+          <span> &phone; +7 (900) 123-45-67 </span>
+          <span> ✉ hello@izpechi.example </span>
+          <span> &target; Ежедневно, 08:00&ndash;20:00 </span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span> &copy; 2026 &laquo;Из печи&raquo; </span>
+        <span> Учебный проект на HTML, CSS и JavaScript </span>
+      </div>
+    </footer>
+    <div aria-live="polite" class="toast" role="status"></div>
+  </body>
+</html>

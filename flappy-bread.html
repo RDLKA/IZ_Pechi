@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Flappy Bread — шуточная аркадная игра пекарни «Из печи»." />
+  <title>Flappy Bread — Из печи</title>
+  <link href="css/style.css" rel="stylesheet" />
+  <link href="css/flappy-bread.css" rel="stylesheet" />
+  <script defer src="js/script.js"></script>
+  <script defer src="js/flappy-bread.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a aria-label="Из печи — на главную" class="brand" href="index.html">
+        <span aria-hidden="true" class="brand-mark"><img src="img/logo-ip.png" alt="" /></span>
+        <span><strong>Из печи</strong><small>пекарня с тёплым характером</small></span>
+      </a>
+      <nav aria-label="Основная навигация" class="main-nav">
+        <a class="nav-link" href="index.html">Главная</a>
+        <a class="nav-link" href="catalog.html">Выпечка</a>
+        <a class="nav-link" href="blog.html">Блог</a>
+        <a class="nav-link" href="about.html">О пекарне</a>
+        <a class="nav-link" href="contacts.html">Контакты</a>
+      </nav>
+      <div class="account-wrap">
+        <button aria-expanded="false" aria-haspopup="true" class="account-button" type="button">Аккаунт <span aria-hidden="true">⌄</span></button>
+        <div class="account-menu">
+          <a data-demo="Аккаунт" href="#">Мой аккаунт</a>
+          <a data-demo="История покупок" href="#">История покупок</a>
+          <a href="games.html">Игры</a>
+          <a href="contacts.html">Связаться с техподдержкой</a>
+          <a data-demo="Настройки" href="#">Настройки</a>
+          <a data-demo="Выход" href="#">Выйти</a>
+        </div>
+      </div>
+      <button aria-expanded="false" aria-label="Открыть меню" class="mobile-menu-button" type="button">☰</button>
+    </div>
+    <div class="mobile-nav">
+      <a class="nav-link" href="index.html">Главная</a>
+      <a class="nav-link" href="catalog.html">Выпечка</a>
+      <a class="nav-link" href="blog.html">Блог</a>
+      <a class="nav-link" href="about.html">О пекарне</a>
+      <a class="nav-link" href="contacts.html">Контакты</a>
+    </div>
+  </header>
+
+  <main class="flappy-page">
+    <section class="flappy-intro">
+      <span class="eyebrow">Аркадное испытание</span>
+      <h1>Flappy <em>Bread</em></h1>
+      <p>Нажимай, чтобы хлебушек взлетал. Пролетай между скалками и не превращайся в тост!</p>
+    </section>
+    <section class="flappy-panel" aria-label="Игра Flappy Bread">
+      <div class="flappy-stats">
+        <div><span>Счёт</span><strong id="flappy-score">0</strong></div>
+        <div><span>Рекорд</span><strong id="flappy-best">0</strong></div>
+      </div>
+      <div class="flappy-stage" id="flappy-stage">
+        <canvas id="flappy-canvas" aria-label="Игровое поле Flappy Bread. Нажимайте пробел или касайтесь экрана, чтобы лететь." role="img"></canvas>
+        <div class="flappy-overlay" id="flappy-overlay">
+          <div class="flappy-overlay-card">
+            <span class="flappy-overlay-icon">🍞</span>
+            <h2 id="flappy-overlay-title">Хлеб готов к полёту?</h2>
+            <p id="flappy-overlay-text">Нажимай пробел, стрелку вверх или касайся игрового поля, чтобы подпрыгнуть.</p>
+            <button class="button button-primary" id="flappy-start" type="button">Начать полёт</button>
+          </div>
+        </div>
+      </div>
+      <p class="flappy-hint">Управление: пробел / ↑ / клик / касание экрана</p>
+    </section>
+    <div class="flappy-back"><a class="text-link" href="games.html">← Ко всем играм</a></div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-bottom"><span>© Из печи</span><span>Пекарня с тёплым характером</span></div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta
+      content="Из печи &mdash; уютная пекарня с хлебом, булочками, пирогами и десертами."
+      name="description"
+    />
+    <title>Контакты &mdash; Из печи</title>
+    <link href="css/style.css" rel="stylesheet" />
+    <script defer="" src="js/script.js"></script>
+  </head>
+  <body class="">
+    <header class="site-header">
+      <div class="header-inner">
+        <a
+          aria-label="Из печи &mdash; на главную"
+          class="brand"
+          href="index.html"
+        >
+          <span aria-hidden="true" class="brand-mark">
+            <img src="img/logo-ip.png" alt="" />
+          </span>
+          <span>
+            <strong> Из печи </strong>
+            <small> пекарня с тёплым характером </small>
+          </span>
+        </a>
+        <nav aria-label="Основная навигация" class="main-nav">
+          <a class="nav-link" href="index.html"> Главная </a>
+          <a class="nav-link" href="catalog.html"> Выпечка </a>
+          <a class="nav-link" href="blog.html"> Блог </a>
+          <a class="nav-link" href="about.html"> О пекарне </a>
+          <a class="nav-link active" href="contacts.html"> Контакты </a>
+        </nav>
+        <div class="account-wrap">
+          <button
+            aria-expanded="false"
+            aria-haspopup="true"
+            class="account-button"
+            type="button"
+          >
+            Аккаунт
+            <span aria-hidden="true"> ⌄ </span>
+          </button>
+          <div class="account-menu">
+            <a data-demo="Аккаунт" href="#"> Мой аккаунт </a>
+            <a data-demo="История покупок" href="#"> История покупок </a>
+            <a href="games.html"> Игры </a>
+            <a href="contacts.html"> Связаться с техподдержкой </a>
+            <a data-demo="Настройки" href="#"> Настройки </a>
+            <a data-demo="Выход" href="#"> Выйти </a>
+          </div>
+        </div>
+        <button
+          aria-expanded="false"
+          aria-label="Открыть меню"
+          class="mobile-menu-button"
+          type="button"
+        >
+          ☰
+        </button>
+      </div>
+      <div class="mobile-nav">
+        <a class="nav-link" href="index.html"> Главная </a>
+        <a class="nav-link" href="catalog.html"> Выпечка </a>
+        <a class="nav-link" href="blog.html"> Блог </a>
+        <a class="nav-link" href="about.html"> О пекарне </a>
+        <a class="nav-link active" href="contacts.html"> Контакты </a>
+      </div>
+    </header>
+    <main>
+      <section class="page-intro">
+        <div class="page-intro-copy">
+          <span class="eyebrow"> Будем на связи </span>
+          <h1>
+            Контакты
+            <em> пекарни </em>
+          </h1>
+          <p>
+            Есть вопрос по ассортименту или работе сайта? Напиши или позвони
+            нам.
+          </p>
+        </div>
+      </section>
+      <section class="section contacts-layout">
+        <div class="contact-cards">
+          <div class="contact-card">
+            <span class="contact-icon"> &phone; </span>
+            <span class="eyebrow"> Телефон </span>
+            <h2>+7 (900) 123-45-67</h2>
+            <p>Ежедневно с 08:00 до 20:00</p>
+          </div>
+          <div class="contact-card">
+            <span class="contact-icon"> ✉ </span>
+            <span class="eyebrow"> Электронная почта </span>
+            <h2>hello@izpechi.example</h2>
+            <p>Ответим на вопросы о пекарне и сайте</p>
+          </div>
+          <div class="contact-card">
+            <span class="contact-icon"> &target; </span>
+            <span class="eyebrow"> Адрес </span>
+            <h2>Улица Хлебная, 12</h2>
+            <p>Адрес вымышленный, для учебного проекта</p>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <span class="eyebrow"> Форма обратной связи </span>
+          <h2>Написать нам</h2>
+          <p>
+            Форма демонстрационная: отправка сообщения на сервер не настроена.
+          </p>
+          <label for="contact-name"> Ваше имя </label>
+          <input
+            id="contact-name"
+            name="name"
+            placeholder="Как к вам обращаться"
+            required=""
+            type="text"
+          />
+          <label for="contact-email"> Электронная почта </label>
+          <input
+            id="contact-email"
+            name="email"
+            placeholder="name@example.com"
+            required=""
+            type="email"
+          />
+          <label for="contact-message"> Сообщение </label>
+          <textarea
+            id="contact-message"
+            name="message"
+            placeholder="Напишите ваш вопрос"
+            required=""
+            rows="4"
+          ></textarea>
+          <button class="button button-primary" type="submit">
+            Подготовить сообщение
+            <span> &rarr; </span>
+          </button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-main">
+        <a class="brand footer-brand" href="index.html">
+          <span aria-hidden="true" class="brand-mark">
+            <img src="img/logo-ip.png" alt="" />
+          </span>
+          <span>
+            <strong> Из печи </strong>
+            <small> пекарня с тёплым характером </small>
+          </span>
+        </a>
+        <p>Свежая выпечка, простые ингредиенты и немного домашнего тепла.</p>
+        <div class="footer-contact">
+          <span> &phone; +7 (900) 123-45-67 </span>
+          <span> ✉ hello@izpechi.example </span>
+          <span> &target; Ежедневно, 08:00&ndash;20:00 </span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span> &copy; 2026 &laquo;Из печи&raquo; </span>
+        <span> Учебный проект на HTML, CSS и JavaScript </span>
+      </div>
+    </footer>
+    <div aria-live="polite" class="toast" role="status"></div>
+  </body>
+</html>

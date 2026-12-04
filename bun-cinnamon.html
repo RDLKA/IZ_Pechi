@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta
+      content="Из печи &mdash; уютная пекарня с хлебом, булочками, пирогами и десертами."
+      name="description"
+    />
+    <title>Булочка с корицей &mdash; Из печи</title>
+    <link href="css/style.css" rel="stylesheet" />
+    <script defer="" src="js/script.js"></script>
+  </head>
+  <body class="product-page">
+    <header class="site-header">
+      <div class="header-inner">
+        <a
+          aria-label="Из печи &mdash; на главную"
+          class="brand"
+          href="index.html"
+        >
+          <span aria-hidden="true" class="brand-mark">
+            <img src="img/logo-ip.png" alt="" />
+          </span>
+          <span>
+            <strong> Из печи </strong>
+            <small> пекарня с тёплым характером </small>
+          </span>
+        </a>
+        <nav aria-label="Основная навигация" class="main-nav">
+          <a class="nav-link" href="index.html"> Главная </a>
+          <a class="nav-link active" href="catalog.html"> Выпечка </a>
+          <a class="nav-link" href="blog.html"> Блог </a>
+          <a class="nav-link" href="about.html"> О пекарне </a>
+          <a class="nav-link" href="contacts.html"> Контакты </a>
+        </nav>
+        <div class="account-wrap">
+          <button
+            aria-expanded="false"
+            aria-haspopup="true"
+            class="account-button"
+            type="button"
+          >
+            Аккаунт
+            <span aria-hidden="true"> ⌄ </span>
+          </button>
+          <div class="account-menu">
+            <a data-demo="Аккаунт" href="#"> Мой аккаунт </a>
+            <a data-demo="История покупок" href="#"> История покупок </a>
+            <a href="games.html"> Игры </a>
+            <a href="contacts.html"> Связаться с техподдержкой </a>
+            <a data-demo="Настройки" href="#"> Настройки </a>
+            <a data-demo="Выход" href="#"> Выйти </a>
+          </div>
+        </div>
+        <button
+          aria-expanded="false"
+          aria-label="Открыть меню"
+          class="mobile-menu-button"
+          type="button"
+        >
+          ☰
+        </button>
+      </div>
+      <div class="mobile-nav">
+        <a class="nav-link" href="index.html"> Главная </a>
+        <a class="nav-link active" href="catalog.html"> Выпечка </a>
+        <a class="nav-link" href="blog.html"> Блог </a>
+        <a class="nav-link" href="about.html"> О пекарне </a>
+        <a class="nav-link" href="contacts.html"> Контакты </a>
+      </div>
+    </header>
+    <main>
+      <section class="product-detail section">
+        <div class="breadcrumbs">
+          <a href="index.html"> Главная </a>
+          <span> / </span>
+          <a href="catalog.html"> Выпечка </a>
+          <span> / </span>
+          <span> Булочка с корицей </span>
+        </div>
+        <div class="product-detail-grid">
+          <div class="detail-image">
+            <img alt="Булочка с корицей" src="img/Булочка с корицей.jpg" />
+          </div>
+          <div class="detail-info">
+            <span class="eyebrow"> Булочки &middot; 120 г </span>
+            <h1>Булочка с корицей</h1>
+            <p class="detail-description">
+              Мягкая булочка с ароматной корицей и нежной сладкой начинкой.
+              Хороший выбор к чаю или кофе.
+            </p>
+            <div class="detail-price-row">
+              <span> Цена за изделие </span>
+              <strong> 95 ₽ </strong>
+            </div>
+            <div class="quantity-control" data-unit-price="95">
+              <span> Количество </span>
+              <div class="quantity-stepper">
+                <button
+                  aria-label="Уменьшить количество"
+                  class="quantity-minus"
+                  type="button"
+                >
+                  &minus;
+                </button>
+                <output aria-live="polite" class="quantity-value"> 1 </output>
+                <button
+                  aria-label="Увеличить количество"
+                  class="quantity-plus"
+                  type="button"
+                >
+                  +
+                </button>
+              </div>
+            </div>
+            <div class="total-row">
+              <span> Итого </span>
+              <strong class="total-price"> 95 ₽ </strong>
+            </div>
+            <div class="detail-facts">
+              <div>
+                <span> Состав </span>
+                <p>
+                  Пшеничная мука, молоко, сливочное масло, сахар, яйцо, корица,
+                  дрожжи.
+                </p>
+              </div>
+              <div>
+                <span> Калорийность </span>
+                <p>325 ккал на 100 г</p>
+              </div>
+            </div>
+            <a class="button button-quiet back-link" href="catalog.html">
+              &larr; Вернуться в каталог
+            </a>
+          </div>
+        </div>
+      </section>
+      <section class="section popular-section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow"> Часто выбирают </span>
+            <h2>Популярные товары</h2>
+          </div>
+          <a class="text-link" href="catalog.html">
+            Весь каталог
+            <span> &rarr; </span>
+          </a>
+        </div>
+        <div class="product-grid popular-grid">
+          <a class="product-card" href="bread-village.html">
+            <div class="product-image">
+              <img
+                alt="Деревенский хлеб"
+                loading="lazy"
+                src="img/Деревенский хлеб.webp"
+              />
+              <span class="product-tag"> Популярное </span>
+            </div>
+            <div class="product-card-body">
+              <span class="product-category"> Хлеб </span>
+              <h3>Деревенский хлеб</h3>
+              <div class="product-card-bottom">
+                <strong> 120 ₽ </strong>
+                <span class="card-arrow"> &nearrow; </span>
+              </div>
+            </div>
+          </a>
+          <a class="product-card" href="bun-cinnamon.html">
+            <div class="product-image">
+              <img
+                alt="Булочка с корицей"
+                loading="lazy"
+                src="img/Булочка с корицей.jpg"
+              />
+              <span class="product-tag"> Популярное </span>
+            </div>
+            <div class="product-card-body">
+              <span class="product-category"> Булочки </span>
+              <h3>Булочка с корицей</h3>
+              <div class="product-card-bottom">
+                <strong> 95 ₽ </strong>
+                <span class="card-arrow"> &nearrow; </span>
+              </div>
+            </div>
+          </a>
+          <a class="product-card" href="pie-salmon.html">
+            <div class="product-image">
+              <img
+                alt="Пирог с лососем"
+                loading="lazy"
+                src="img/Пирог с лососем.jpg"
+              />
+              <span class="product-tag"> Популярное </span>
+            </div>
+            <div class="product-card-body">
+              <span class="product-category"> Пироги </span>
+              <h3>Пирог с лососем</h3>
+              <div class="product-card-bottom">
+                <strong> 850 ₽ </strong>
+                <span class="card-arrow"> &nearrow; </span>
+              </div>
+            </div>
+          </a>
+          <a class="product-card" href="dessert-croissant.html">
+            <div class="product-image">
+              <img alt="Круассан" loading="lazy" src="img/Круассан.webp" />
+              <span class="product-tag"> Популярное </span>
+            </div>
+            <div class="product-card-body">
+              <span class="product-category"> Десерты </span>
+              <h3>Круассан</h3>
+              <div class="product-card-bottom">
+                <strong> 140 ₽ </strong>
+                <span class="card-arrow"> &nearrow; </span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-main">
+        <a class="brand footer-brand" href="index.html">
+          <span aria-hidden="true" class="brand-mark">
+            <img src="img/logo-ip.png" alt="" />
+          </span>
+          <span>
+            <strong> Из печи </strong>
+            <small> пекарня с тёплым характером </small>
+          </span>
+        </a>
+        <p>Свежая выпечка, простые ингредиенты и немного домашнего тепла.</p>
+        <div class="footer-contact">
+          <span> &phone; +7 (900) 123-45-67 </span>
+          <span> ✉ hello@izpechi.example </span>
+          <span> &target; Ежедневно, 08:00&ndash;20:00 </span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span> &copy; 2026 &laquo;Из печи&raquo; </span>
+        <span> Учебный проект на HTML, CSS и JavaScript </span>
+      </div>
+    </footer>
+    <div aria-live="polite" class="toast" role="status"></div>
+  </body>
+</html>
